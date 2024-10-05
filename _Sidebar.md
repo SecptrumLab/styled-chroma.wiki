@@ -1,3 +1,5 @@
+
+***
 ### Styled Chroma
 
 * [[Home]]
@@ -6,3 +8,4 @@
 * [[API Reference]]
 * [[Contributing Guidelines]]
 * [[Troubleshooting]]
+***
