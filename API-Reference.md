@@ -7,7 +7,7 @@ This page provides a detailed reference for the styled-chroma API.
 1. [styled](#styled)
 2. [css](#css)
 3. [createGlobalStyle](#createglobalstyle)
-5. [ThemeProvider](#themeprovider)
+4. [keyframes](#keyframes)
 
 ## styled
 
@@ -44,43 +44,62 @@ const Button = styled<'button', { primary?: boolean }>('button')`
 A helper function to generate CSS from a template literal.
 
 ### Syntax
-***Note:*** css api is not available yet
 
-## ThemeProvider
+```typescript
+css`...`: string
+```
 
-A component to provide theme values to styled components.
+### Example
+
+```bash
+const Container = styled('div')`
+  background: black;
+  css`
+ display: flex;
+`
+`
+```
+
+
+## createGlobalStyle
+
+A function to create global styles.
+
+### Example
+
+```bash
+const GlobalStyle = createGlobalStyle` 
+body { 
+margin: 0; 
+padding: 0; 
+font-family: sans-serif; 
+}`;
+// Usage in your app
+<>
+{GlobalStyle}
+<App />
+</>
+```
+
+
+## keyframes
+
+A helper function to create keyframe animations.
 
 ### Syntax
 
 ```typescript
- <ThemeProvider theme={theme}>{children}</ThemeProvider>
+keyframes...: Keyframes
 ```
-
-### Props
-
-- `theme`: An object containing theme values.
 
 ### Example
 
-```typescript
-const theme = {
-colors: {
-primary: 'blue',
-secondary: 'gray',
-},
-};
-
- <ThemeProvider theme={theme}>
-<App />
-</ThemeProvider>
-```
-
-
-## Accessing Props and Theme
-
-Within a styled component, you can access props and theme values:
 ```bash
-const ThemedButton = styled<'button', { secondary?: boolean }>('button') background-color: 
-${props => props.secondary ? props.theme.colors.secondary : props.theme.colors.primary }; 
-color: white; padding: 10px 20px;;
+const fadeIn = keyframes` 
+from { opacity: 0}; 
+to { opacity: 1};
+`
+const FadeInDiv = styled('div')` 
+animation: ${fadeIn} 1s ease-in;
+`
 ```
