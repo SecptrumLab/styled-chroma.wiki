@@ -76,7 +76,7 @@ font-family: sans-serif;
 }`;
 // Usage in your app
 <>
-{GlobalStyle}
+<GlobalStyle/>
 <App />
 </>
 ```
