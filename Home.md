@@ -9,10 +9,11 @@ This wiki serves as the main documentation hub for styled-chroma.
 - [[API Reference]]
 - [[Contributing Guidelines]]
 - [[Troubleshooting]]
+- [[Exported Types]]
 
 ## About the Project
 
-Styled Chroma is a flexible styling library for modern web applications.
+Styled Chroma is a flexible styling library for React application
 
 ## Getting Started
 
