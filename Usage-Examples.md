@@ -24,11 +24,14 @@ const Button = styled('button')`
 ### Using Custom Props
 
 ```typescript
-interface ButtonProps {
+import { ButtonProps } from "styled-chroma/dist/types";
+import { styled } from "styled-chroma";
+
+interface ButtonTypes extends ButtonProps {
   primary?: boolean;
 }
 
-const Button = styled<'button', ButtonProps>('button')`
+const Button = styled<ButtonTypes>('button')`
   background-color: ${props => props.primary ? 'blue' : 'gray'};
   color: white;
   padding: 10px 20px;
@@ -66,11 +69,14 @@ const SecondaryButton = styled(BaseButton)`
 ### Conditional Styling
 
 ```typescript
-interface BoxProps {
+import { DivProps } from "styled-chroma/dist/types";
+import { styled } from "styled-chroma"
+
+interface BoxProps extends DivProps {
   variant: 'success' | 'error' | 'warning';
 }
 
-const Box = styled<'div', BoxProps>('div')`
+const Box = styled<BoxProps>('div')`
   padding: 20px;
   border-radius: 4px;
   ${props => {
