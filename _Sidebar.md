@@ -8,4 +8,5 @@
 * [[API Reference]]
 * [[Contributing Guidelines]]
 * [[Troubleshooting]]
+* [[Exported Types]]
 ***
