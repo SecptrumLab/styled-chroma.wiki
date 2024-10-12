@@ -1,0 +1,18 @@
+---
+
+<div align="center">
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/517576f9-41bb-41be-8286-5f315453edf3" alt="Styled Chroma Logo" width="200" height="200">
+</p>
+
+[![GitHub stars](https://img.shields.io/github/stars/SecptrumLab/styled-chroma.svg?style=social&label=Star)](https://github.com/SecptrumLab/styled-chroma)
+[![npm version](https://img.shields.io/npm/v/styled-chroma.svg)](https://www.npmjs.com/package/styled-chroma)
+[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://github.com/SecptrumLab/styled-chroma/blob/main/LICENSE)
+
+[Documentation](https://github.com/SecptrumLab/styled-chroma/wiki) | [API Reference](https://github.com/SecptrumLab/styled-chroma#api-reference) | [Contributing](https://github.com/SecptrumLab/styled-chroma/blob/main/CONTRIBUTING.MD) | [Issues](https://github.com/SecptrumLab/styled-chroma/issues)
+
+</div>
+
+<p align="center">
+  <sub>Built with ❤️ by the Secptrum Lab team. Licensed under the Apache License 2.0.</sub>
+</p>
