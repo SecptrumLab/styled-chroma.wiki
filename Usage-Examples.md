@@ -24,10 +24,9 @@ const Button = styled('button')`
 ### Using Custom Props
 
 ```typescript
-import { ButtonProps } from "styled-chroma/dist/types";
 import { styled } from "styled-chroma";
 
-interface ButtonTypes extends ButtonProps {
+interface ButtonTypes {
   primary?: boolean;
 }
 
@@ -69,10 +68,9 @@ const SecondaryButton = styled(BaseButton)`
 ### Conditional Styling
 
 ```typescript
-import { DivProps } from "styled-chroma/dist/types";
 import { styled } from "styled-chroma"
 
-interface BoxProps extends DivProps {
+interface BoxProps {
   variant: 'success' | 'error' | 'warning';
 }
 
@@ -110,6 +108,73 @@ const Input = styled('input')`
 
 // Usage
 <Input type="text" placeholder="Enter your name" />
+```
+
+> **Note:** To add custom props to an existing component, you'll need to extend its props.
+
+### Example
+
+```typescript
+import { styled } from "styled-chroma";
+import { ComponentProps } from "react";
+
+const CustomComponent = ({
+  className,
+  children,
+}: {
+  className?: string;
+  children: React.ReactNode;
+}) => <div className={className}>{children}</div>;
+
+// Use ComponentProps to inherit props from the custom component.
+// Only extend props when adding style to an existing component.
+interface StyledCustomComponentProps
+  extends ComponentProps<typeof CustomComponent> {
+  backgroundColor?: string;
+}
+
+const StyledCustomComponent = styled<StyledCustomComponentProps>(
+  CustomComponent
+)`
+  background-color: ${(props) => props.backgroundColor || "white"};
+  padding: 20px;
+`;
+
+// Usage
+<StyledCustomComponent backgroundColor="lightblue">
+  Custom styled component
+</StyledCustomComponent>;
+```
+
+* Alternatively, import the element props directly from styled-chroma.
+
+```typescript
+import { styled, DivProps } from "styled-chroma";
+
+const CustomComponent = ({
+  className,
+  children,
+}: {
+  className?: string;
+  children: React.ReactNode;
+}) => <div className={className}>{children}</div>;
+
+// Only extend props when adding style to an existing component.
+interface StyledCustomComponentProps extends DivProps  {
+  backgroundColor?: string;
+}
+
+const StyledCustomComponent = styled<StyledCustomComponentProps>(
+  CustomComponent
+)`
+  background-color: ${(props) => props.backgroundColor || "white"};
+  padding: 20px;
+`;
+
+// Usage
+<StyledCustomComponent backgroundColor="lightblue">
+  Custom styled component
+</StyledCustomComponent>;
 ```
 
 
