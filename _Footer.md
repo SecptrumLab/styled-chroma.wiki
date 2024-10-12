@@ -1,8 +1,10 @@
 ---
 
 <div align="center">
+
 <p align="center">
   <img src="https://github.com/user-attachments/assets/517576f9-41bb-41be-8286-5f315453edf3" alt="Styled Chroma Logo" width="200" height="200">
+  <h4> A cutting-edge styling library for React that brings simplicity and power to your component design </h4>
 </p>
 
 [![GitHub stars](https://img.shields.io/github/stars/SecptrumLab/styled-chroma.svg?style=social&label=Star)](https://github.com/SecptrumLab/styled-chroma)
