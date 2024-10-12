@@ -9,7 +9,9 @@
 
 [![GitHub stars](https://img.shields.io/github/stars/SecptrumLab/styled-chroma.svg?style=social&label=Star)](https://github.com/SecptrumLab/styled-chroma)
 [![npm version](https://img.shields.io/npm/v/styled-chroma.svg)](https://www.npmjs.com/package/styled-chroma)
+[![npm bundle size](https://img.shields.io/bundlephobia/minzip/styled-chroma)](https://bundlephobia.com/result?p=styled-chroma)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://github.com/SecptrumLab/styled-chroma/blob/main/LICENSE)
+[![module formats](https://img.shields.io/badge/module%20formats-ESM%2FCJS%2FUMD-blue)](https://www.npmjs.com/package/styled-chroma)
 
 [Documentation](https://github.com/SecptrumLab/styled-chroma/wiki) | [API Reference](https://github.com/SecptrumLab/styled-chroma#api-reference) | [Contributing](https://github.com/SecptrumLab/styled-chroma/blob/main/CONTRIBUTING.MD) | [Issues](https://github.com/SecptrumLab/styled-chroma/issues)
 
